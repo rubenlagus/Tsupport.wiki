@@ -12,4 +12,14 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 
 ## New/Removed features
 ### New features
-[...]
+- **Templates support** - You can easily create and edit templates from within the app itself.
+- **Mark as read** - Unread messages will be marked as read when answered.
+- **Unread messages first** - Unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
+
+### Removed features
+- Import contacts from device.
+- Background notification system. Push notifications.
+- Create new group.
+- Create new secret chat.
+- Automatic download.
+- [...]
