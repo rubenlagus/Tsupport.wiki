@@ -12,14 +12,22 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 
 ## New/Removed features
 ### New features
-- **Templates support** - You can easily create and edit templates from within the app itself.
+- **Templates support** - You can easily create and edit templates from within the app itself (from a sent message or Templates menu in Settings).
+- **Templates keyboard** - Holding the Emoji button will show up a special Template keyboard from where you will be able to insert any of your templates!
 - **Mark as read** - Unread messages will be marked as read when answered.
 - **Unread messages first** - Unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
+- **Update chat list button** - It will refresh the chat list if there's any problem with it.
 
 ### Removed features
+- Auto sync.
+- Permission regarding contacts.
+- SMS listener and related permission.
+- Location functionality and related permission.
+- Auto-start when system boots.
 - Import contacts from device.
-- Background notification system. Push notifications.
 - Create new group.
 - Create new secret chat.
-- Automatic download.
-- [...]
+- "Contact joined Telegram" notification.
+- "Share contact info" and "Start secret chat" messages.
+- Change background.
+- Record voice notes.
