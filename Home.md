@@ -20,11 +20,10 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 
 ### Removed features
 - Auto sync.
-- Permission regarding contacts.
+- Import contacts from device and related permission.
 - SMS listener and related permission.
 - Location functionality and related permission.
 - Auto-start when system boots.
-- Import contacts from device.
 - Create new group.
 - Create new secret chat.
 - "Contact joined Telegram" notification.
