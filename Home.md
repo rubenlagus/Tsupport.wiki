@@ -11,14 +11,14 @@ First TSupport client was created for Windows desktops, but as our [TSI](https:/
 Keeping in mind that some of our volunteers have their own lives, family, job and so, and they may not have access to their personal computer, we thought that it would be useful to make an Android version, so they can have quick access to the support system whenever and wherever they want.
 
 ## New/Removed features
-### New features
+#### New features
 - **Templates support** - You can easily create and edit templates from within the app itself (from a sent message or Templates menu in Settings).
 - **Templates keyboard** - Holding the Emoji button will show up a special Template keyboard from where you will be able to insert any of your templates!
 - **Mark as read** - Unread messages will be marked as read when answered.
 - **Unread messages first** - Unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
 - **Update chat list button** - It will refresh the chat list if there's any problem with it.
 
-### Removed features
+#### Removed features
 - Auto sync.
 - Import contacts from device and related permission.
 - SMS listener and related permission.
