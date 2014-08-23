@@ -17,6 +17,7 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - **Mark as read** - Unread messages will be marked as read when answered.
 - **Unread messages first** - Unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
 - **Update chat list button** - It will refresh the chat list if there's any problem with it.
+- **Search function** - You can search for text from inside chats, easier than ever!
 
 #### Removed features
 - Auto sync.
