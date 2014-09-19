@@ -18,7 +18,7 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - **Unread messages first** - Unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
 - **Update chat list button** - It will refresh the chat list if there's any problem with it.
 - **Search function** - You can search for text from inside chats, easier than ever!
-- **Own a chat** - When you answer a user, a warning will be shown to a team mate if he/she gets into that chat. Say goodbye to double answers and stolen conversations!! :smile: 
+- **Own a chat** - When you answer a user, a warning will be shown to a team mate if he/she gets into that chat. You can as well unassign and reassign that chat to you. Say goodbye to double answers and stolen conversations!! :smile: 
 
 #### Removed features
 - Auto sync.
