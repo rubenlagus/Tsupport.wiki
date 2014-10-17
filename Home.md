@@ -13,12 +13,13 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 ## New/Removed features
 #### New features
 - **Templates support** - You can easily create and edit templates from within the app itself (from a sent message or Templates menu in Settings).
-- **Templates keyboard** - Holding the Emoji button will show up a special Template keyboard from where you will be able to insert any of your templates!
-- **Mark as read** - Unread messages will be marked as read when answered.
+- **Templates keyboard** - Holding the Emoji button will change standard keyboard for a special Template keyboard from where you will be able to insert any of your templates.
+- **Templates suggestion** - When you start typing a message, a dropdown list will show up with a list of matched templates – inserting templates is easier that ever!
+- **Mark as read** - Unread messages only will be marked as read when answered.
 - **Unread messages first** - Unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
 - **Update chat list button** - It will refresh the chat list if there's any problem with it.
-- **Search function** - You can search for text from inside chats, easier than ever!
-- **Own a chat** - When you answer a user, a warning will be shown to a team mate if he/she gets into that chat. You can as well unassign and reassign that chat to you. Say goodbye to double answers and stolen conversations!! :smile: 
+- **Search function** - You can search for chats' text, finally!
+- **Own a chat** - When you open a chat, a warning will be shown if a team mate is already answering that user. You can as well unassign and reassign that chat to you. Say goodbye to double answers and stolen conversations!! :smile: 
 
 #### Removed features
 - Auto sync.
