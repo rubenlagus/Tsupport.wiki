@@ -20,6 +20,7 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - **Update chat list button** - It will refresh the chat list if there's any problem with it.
 - **Search function** - You can search for chats' text, finally!
 - **Own a chat** - When you open a chat, a warning will be shown if a team mate is already answering that user. You can as well unassign and reassign that chat to you. Say goodbye to double answers and stolen conversations!! :smile: 
+- **Link with Trello** - Now you can link you TSupport app with Trello in order to download a list of open and solved issues. Inform users about the state of their notified issues, so they can feel as important as they are.
 
 #### Removed features
 - Auto sync.
