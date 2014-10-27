@@ -11,3 +11,4 @@
     - Editing templates.
     - Inserting keywords.
     - Using templates Keyboard.
+  5. Linking with Trello.
