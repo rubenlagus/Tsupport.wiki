@@ -1,1 +1,1 @@
-[Tsupport Client for Android ](https://play.google.com/store/apps/details?id=org.tsupport.messenger)
+[Tsupport Client for Android ](https://trello.com/c/RKN6GxAj)
