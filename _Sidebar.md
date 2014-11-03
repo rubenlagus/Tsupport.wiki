@@ -7,9 +7,9 @@
   3. First use of TSupport.
   4. Using Templates system.
     - Using default templates.
-    - Creating new templates.
+    - Creating new templates. *(Note: add overwritting templates)*
     - Editing templates.
-    - Inserting keywords.
-    - Using templates Keyboard.
-  5. Using #Hashtags.
-  6. Linking with Trello.
+    - Importing/Exporting templates.
+    - Using templates Keyboard. *(Also autocomplete and `key(` system)*
+  5. Linking with Trello.
+  6. Using #Hashtags.
