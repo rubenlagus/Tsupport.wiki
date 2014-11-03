@@ -11,4 +11,5 @@
     - Editing templates.
     - Inserting keywords.
     - Using templates Keyboard.
-  5. Linking with Trello.
+  5. Using #Hashtags.
+  6. Linking with Trello.
