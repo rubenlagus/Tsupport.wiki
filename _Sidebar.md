@@ -11,5 +11,7 @@
     - Editing templates.
     - Importing/Exporting templates.
     - Using templates Keyboard. *(Also autocomplete and `key(` system)*
-  5. Linking with Trello.
+  5. TSupport and Trello.
+    - Linking with Trello.
+    - Using Trello in TSupport.
   6. Using #Hashtags.
