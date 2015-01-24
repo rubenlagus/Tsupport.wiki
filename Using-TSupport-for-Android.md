@@ -1,10 +1,10 @@
-![Telegram logo](http://i.imgur.com/9b23hT4.png)
+![Telegram logo](http://i.imgur.com/vdNTgn3.png)
 
 This Wiki will guide you using TSupport and all of its features.
   1. [Installing TSupport.](https://github.com/rubenlagus/Tsupport/wiki/1.-Installing-TSupport)
   2. [Logging in TSupport.](https://github.com/rubenlagus/Tsupport/wiki/2.-Logging-in-TSupport)
   3. [First use of TSupport.](https://github.com/rubenlagus/Tsupport/wiki/3.-First-use-of-TSupport)
-  4. Using Templates system.
+  4. [Using Templates system.](https://github.com/rubenlagus/Tsupport/wiki/4.Using-Templates-system)
     - Using default templates.
     - Creating new templates.
     - Editing templates.
