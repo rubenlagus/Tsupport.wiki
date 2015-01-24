@@ -1,4 +1,4 @@
-![Telegram logo](http://i.imgur.com/9b23hT4.png)
+![Telegram logo](http://i.imgur.com/vdNTgn3.png)
 
 ## What is TSupport?
 
