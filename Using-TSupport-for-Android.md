@@ -5,11 +5,10 @@ This Wiki will guide you using TSupport and all of its features.
   2. [Logging in TSupport.](https://github.com/rubenlagus/Tsupport/wiki/2.-Logging-in-TSupport)
   3. [First use of TSupport.](https://github.com/rubenlagus/Tsupport/wiki/3.-First-use-of-TSupport)
   4. [Using Templates system.](https://github.com/rubenlagus/Tsupport/wiki/4.-Using-Templates-system)
-    - Using default templates.
-    - Creating new templates.
-    - Editing templates.
-    - Importing/Exporting templates.
-    - Using templates Keyboard.
+    - Loading default templates.
+    - Creating and editing templates.
+    - Importing and exporting templates.
+    - Inserting templates: Auto-complete, keyboard and code systems.
   5. TSupport and Trello.
     - Linking with Trello.
     - Using Trello in TSupport.
