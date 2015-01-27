@@ -6,7 +6,7 @@
   2. [Logging in TSupport.](https://github.com/rubenlagus/Tsupport/wiki/2.-Logging-in-TSupport)
   3. [First use of TSupport.](https://github.com/rubenlagus/Tsupport/wiki/3.-First-use-of-TSupport)
   4. [Using Templates system.](https://github.com/rubenlagus/Tsupport/wiki/4.-Using-Templates-system)
-    - Loading default templates.
+    - [Loading default templates.](https://github.com/rubenlagus/Tsupport/wiki/4.1.-Loading-default-templates)
     - Creating and editing templates. *(Note: add overwritting templates)*
     - Importing and exporting templates.
     - Inserting templates: Auto-complete, keyboard and code systems. *(`key(` system)*
