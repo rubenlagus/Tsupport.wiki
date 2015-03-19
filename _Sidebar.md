@@ -8,7 +8,7 @@
   4. [Using Templates system.](https://github.com/rubenlagus/Tsupport/wiki/4.-Using-Templates-system)
     - [Loading default templates.](https://github.com/rubenlagus/Tsupport/wiki/4.1.-Loading-default-templates)
     - [Creating and editing templates.](https://github.com/rubenlagus/Tsupport/wiki/4.2.-Creating-and-editing-templates)
-    - Importing and exporting templates.
+    - [Importing and exporting templates.](https://github.com/rubenlagus/Tsupport/wiki/4.3.-Importing-and-exporting-templates)
     - Inserting templates: Auto-complete, keyboard and code systems. *(`key(` system)*
   5. Trello integration.
     - Linking with Trello.
