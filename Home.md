@@ -35,4 +35,7 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - "Share contact info" and "Start secret chat" messages.
 - Change background.
 - Record voice notes.
-- Edit name and picture profile.
+- Edit name.
+- Edit profile picture.
+- Edit phone number.
+- Edit username.
