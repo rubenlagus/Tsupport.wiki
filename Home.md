@@ -15,13 +15,13 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - **Mark as read** - Unread messages only will be marked as read when answered.
 - **Unread messages first** - Unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
 - **Refresh chat list button** - It will refresh the chat list if there's any problem with it.
-- **Search function** - You can search for chats' text, finally!
 - **Templates support** - You can easily create and edit templates from within the app itself (from a sent message or Templates menu in Settings).
 - **Templates keyboard** - Holding the Emoji button will change standard keyboard for a special Template keyboard from where you will be able to insert any of your templates.
 - **Templates suggestion** - When you start typing a message, a dropdown list will show up with a list of matched templates – inserting templates is easier that ever!
 - **Own a chat** - When you open a chat, a warning will be shown if a team mate is already answering that user. You can as well unassign and reassign that chat to you. Say goodbye to double answers and stolen conversations!! :smile: 
 - **Don't load users' profile pic** - You can save storage and Internet data traffic enabling this feature.
 - **Link with Trello** - Now you can link you TSupport app with Trello in order to download a list of open and solved issues. Inform users about the state of their notified issues, so they can feel as important as they are.
+- **Clear cache** - If app's size gets too big, just use this feature to free some space in your device.
 
 #### Removed features
 - Auto sync.
