@@ -10,6 +10,5 @@ This Wiki will guide you using TSupport and all of its features.
     - [Importing and exporting templates.](https://github.com/rubenlagus/Tsupport/wiki/4.3.-Importing-and-exporting-templates)
     - [Inserting templates: Auto-complete, keyboard and code systems.](https://github.com/rubenlagus/Tsupport/wiki/4.4.-Inserting-templates:-Auto-complete,-keyboard-and-code-systems)
   5. [Trello integration.](https://github.com/rubenlagus/Tsupport/wiki/5.-Trello-integration)
-  6. Using #Hashtags.
 
-If you miss anything, please report it through [Issues](https://github.com/rubenlagus/Tsupport/issues) :wink:
+If you miss anything or see any mistake, please report it through [Issues](https://github.com/rubenlagus/Tsupport/issues) :wink:
