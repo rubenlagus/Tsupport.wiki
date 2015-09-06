@@ -15,7 +15,7 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - **Unread messages first** - Chats with unread messages are shown at the top of chat list – don't leave any question unanswered! :wink:
 - **Mark as read** - You can now mark conversations as read without sending any message.
 - **Refresh Chat List button** - It will refresh the chat list if there's any problem with it.
-- **Own a chat** - When you open a chat, an icon will be shown over user's profile picture when a team mate is already answering that user. You can as well unassign and reassign that chat to you. Say goodbye to double answers and stolen conversations!! :smile: 
+- **Own a chat** - When you open a chat, an icon will be shown over user's profile picture when a team mate is already answering that user. You can as well unassign and reassign that chat to you. Say goodbye to double answers and stolen conversations!!
 - **Don't load users' profile pic** - You can save storage and Internet data traffic enabling this feature.
 - **Link with Trello** - Now you can link you TSupport app with Trello in order to download a list of open and solved issues. Inform users about the state of their notified issues, so they can feel as important as they really are.
 - **Templates support** - You can easily create and edit templates from within the app itself (from a sent message or Templates menu in Settings).
